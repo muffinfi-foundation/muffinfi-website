@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MuffinFi – Whitepaper</title>
+  <link rel="stylesheet" href="c_home-page-destkop.css" />
+</head>
+<body>
+  <!-- Zde může být obsah, ale Figma plugin ho vyrenderuje přes JS -->
+  <script src="c_home-page-destkop.js"></script>
+</body>
+</html>
